@@ -1,7 +1,7 @@
 # Toggler
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-brightgreen.svg?style=flat)](https://swift.org/package-manager/)
 [![CocoaPods](https://img.shields.io/cocoapods/v/Toggler.svg?style=flat)](https://cocoapods.org/pods/Toggler)
-[![Platform: iOS 13+](https://img.shields.io/badge/platform-iOS%2013%2B-blue.svg?style=flat)](https://developer.apple.com/ios/)
+[![Platform: iOS 15+](https://img.shields.io/badge/platform-iOS%2013%2B-blue.svg?style=flat)](https://developer.apple.com/ios/)
 [![Swift 6.0](https://img.shields.io/badge/Swift-6.0-orange.svg?style=flat)](https://developer.apple.com/swift/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/younatics/Toggler/blob/master/LICENSE)
 
@@ -58,7 +58,7 @@ func buttonClicked(_ sender: UIButton) {
 ```
 ## Requirements
 
-`Toggler` requires Swift 6.0 and iOS 13.0 or later. It supports Swift Package Manager and CocoaPods.
+`Toggler` requires Swift 6.0 and iOS 15.0 or later. It supports Swift Package Manager and CocoaPods.
 
 ## Installation
 
